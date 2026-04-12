@@ -30,11 +30,15 @@ Install dependencies:
 
 Bash
 pip install streamlit openai python-dotenv
+
+
 Configure API Key:
 Create a .env file in the root directory and add your key:
 
 مقتطف الرمز
 OPENAI_API_KEY=your_openai_api_key_here
+
+
 Prepare Stickers:
 Ensure you have a folder named stickers with images prefixed as happy, sad, angry, or sarcastic.
 
